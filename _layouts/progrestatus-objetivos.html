@@ -80,7 +80,13 @@ var MET_SCORES_BY_GOAL = {
   {% include components/reporting-status-introduction.html %}
 
   <!-- Barra panorÃ¡mica: 17 objetivos situados segÃºn su puntuaciÃ³n -->
-  <h2 class="om-overview-title">{{ 'status.goals_report' | t }}</h2>
+  {% assign _goals_desc = 'status.goals_report_desc' | t %}
+  {% assign _has_goals_desc = false %}
+  {% if _goals_desc != 'status.goals_report_desc' and _goals_desc != '' %}{% assign _has_goals_desc = true %}{% endif %}
+  <h2 class="om-overview-title{% if _has_goals_desc %} om-overview-title--with-desc{% endif %}">{{ 'status.goals_report' | t }}</h2>
+  {% if _has_goals_desc %}
+  <p class="om-overview-desc">{{ _goals_desc }}</p>
+  {% endif %}
   <div class="om-overview-section">
     <div class="om-overview-track om-overview-track--icons"
          id="om-overview-track" aria-hidden="true">

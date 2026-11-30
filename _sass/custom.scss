@@ -1337,6 +1337,15 @@ div.goal-target {
     margin-bottom: 24px;
   }
 
+  // Si hay explicación bajo el título, el margen lo pone el párrafo
+  .om-overview-title--with-desc {
+    margin-bottom: 8px;
+  }
+
+  .om-overview-desc {
+    margin: 0 0 24px;
+  }
+
   .om-overview-section {
     margin-top: 16px;
     padding-top: 8px;
