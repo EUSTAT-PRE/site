@@ -80,7 +80,17 @@ var MET_SCORES_BY_GOAL = {
   {% include components/reporting-status-introduction.html %}
 
   <!-- Barra panorÃ¡mica: 17 objetivos situados segÃºn su puntuaciÃ³n -->
-  <h2 class="om-overview-title">{{ 'status.goals_report' | t }}</h2>
+  {% assign _goals_desc = 'status.goals_report_desc' | t %}
+  {% assign _has_goals_desc = false %}
+  {% if _goals_desc != 'status.goals_report_desc' and _goals_desc != '' %}{% assign _has_goals_desc = true %}{% endif %}
+  <div class="om-section-head">
+    <h2 class="om-overview-title{% if _has_goals_desc %} om-overview-title--with-desc{% endif %}">{{ 'status.goals_report' | t }}</h2>
+    {% include components/progreso-actions.html csv="progreso_objetivos.csv" %}
+  </div>
+  {% if _has_goals_desc %}
+  <p class="om-overview-desc">{{ _goals_desc }}</p>
+  {% endif %}
+  {% include components/progreso-actions.html csv="progreso_objetivos.csv" mobile=true %}
   <div class="om-overview-section">
     <div class="om-overview-track om-overview-track--icons"
          id="om-overview-track" aria-hidden="true">
@@ -139,7 +149,13 @@ var MET_SCORES_BY_GOAL = {
   <section class="om-informe-section">
     {% assign _met_overall = metas_data | where: "goal", "overall" %}
     {% assign _met_total   = _met_overall | map: "total" | first | times: 1 %}
-    <h2>{{ 'status.targets_report' | t }} <span class="total-inline"><span>{{ _met_total }}</span></span></h2>
+    <div class="om-section-head">
+      <h2>{{ 'status.targets_report' | t }} <span class="total-inline"><span>{{ _met_total }}</span></span></h2>
+      {% include components/progreso-actions.html csv="progreso_metas.csv" %}
+    </div>
+    {% assign _targets_desc = 'status.targets_report_desc' | t %}
+    {% if _targets_desc != 'status.targets_report_desc' and _targets_desc != '' %}<p class="om-overview-desc">{{ _targets_desc }}</p>{% endif %}
+    {% include components/progreso-actions.html csv="progreso_metas.csv" mobile=true %}
     <div class="goal goal-overall">
       <div class="frame goal-tiles">
         <img src="{{ site.baseurl }}/assets/img/SDG Wheel_Transparent-01.png"
@@ -210,7 +226,13 @@ var MET_SCORES_BY_GOAL = {
   <section class="om-informe-section">
     {% assign _ind_overall = ind_data | where: "goal", "overall" %}
     {% assign _ind_total   = _ind_overall | map: "total" | first | times: 1 %}
-    <h2>{{ 'status.indicators_report' | t }} <span class="total-inline"><span>{{ _ind_total }}</span></span></h2>
+    <div class="om-section-head">
+      <h2>{{ 'status.indicators_report' | t }} <span class="total-inline"><span>{{ _ind_total }}</span></span></h2>
+      {% include components/progreso-actions.html csv="progreso.csv" %}
+    </div>
+    {% assign _indicators_desc = 'status.indicators_report_desc' | t %}
+    {% if _indicators_desc != 'status.indicators_report_desc' and _indicators_desc != '' %}<p class="om-overview-desc">{{ _indicators_desc }}</p>{% endif %}
+    {% include components/progreso-actions.html csv="progreso.csv" mobile=true %}
     <div class="goal goal-overall">
       <div class="frame goal-tiles">
         <img src="{{ site.baseurl }}/assets/img/SDG Wheel_Transparent-01.png"
