@@ -3620,7 +3620,10 @@ ul.iconillo {
   display: none;
   margin-top: 12px; }
 @media (max-width: 992px) {
-  .layout-progrestatus .progreso-intro-header .progreso-action-icons, .layout-progrestatus-metas .progreso-intro-header .progreso-action-icons, .layout-progrestatus-objetivos .progreso-intro-header .progreso-action-icons {
+  .layout-progrestatus .progreso-intro-header .progreso-action-icons, .layout-progrestatus-metas .progreso-intro-header .progreso-action-icons, .layout-progrestatus-objetivos .progreso-intro-header .progreso-action-icons,
+  .layout-progrestatus .om-section-head .progreso-action-icons,
+  .layout-progrestatus-metas .om-section-head .progreso-action-icons,
+  .layout-progrestatus-objetivos .om-section-head .progreso-action-icons {
     display: none; }
   .layout-progrestatus .progreso-action-icons-mobile, .layout-progrestatus-metas .progreso-action-icons-mobile, .layout-progrestatus-objetivos .progreso-action-icons-mobile {
     display: flex; } }
@@ -3630,7 +3633,10 @@ ul.iconillo {
     -webkit-print-color-adjust: exact;
     print-color-adjust: exact; }
 
-  .layout-progrestatus .progreso-action-icons, .layout-progrestatus-metas .progreso-action-icons, .layout-progrestatus-objetivos .progreso-action-icons,
+  .layout-progrestatus-objetivos .progreso-action-icons,
+  .layout-progrestatus .progreso-action-icons,
+  .layout-progrestatus-metas .progreso-action-icons,
+  .layout-progrestatus-objetivos .progreso-action-icons,
   .layout-progrestatus .progreso-action-icons-mobile,
   .layout-progrestatus-metas .progreso-action-icons-mobile,
   .layout-progrestatus-objetivos .progreso-action-icons-mobile,
@@ -3980,8 +3986,18 @@ div.goal-target {
     break-inside: avoid; } }
 .layout-progrestatus-objetivos {
   padding-bottom: 60px; }
-  .layout-progrestatus-objetivos .om-overview-title {
-    margin-bottom: 24px; }
+  .layout-progrestatus-objetivos .om-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px; }
+    .layout-progrestatus-objetivos .om-section-head > h2 {
+      margin: 0; }
+  .layout-progrestatus-objetivos .om-overview-desc {
+    margin: 0 0 24px; }
+  .layout-progrestatus-objetivos .progreso-action-icons-mobile {
+    margin: -12px 0 24px; }
   .layout-progrestatus-objetivos .om-overview-section {
     margin-top: 16px;
     padding-top: 8px; }
@@ -4229,8 +4245,7 @@ div.goal-target {
       height: 70px; } }
   .layout-progrestatus-objetivos .om-informe-section {
     margin-top: 100px; }
-    .layout-progrestatus-objetivos .om-informe-section > h2 {
-      margin-bottom: 24px;
+    .layout-progrestatus-objetivos .om-informe-section .om-section-head > h2 {
       display: flex;
       align-items: center;
       gap: 10px; }

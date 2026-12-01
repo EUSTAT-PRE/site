@@ -142,7 +142,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261130122950">
+        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261201113136">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -574,29 +574,7 @@ var MET_SCORES_BY_GOAL = {
       Estadísticas de progreso
     
   </h1>
-  <div class="progreso-action-icons">
-    <a href="https://eustat-pre.github.io/data/progreso.csv"
-       class="progreso-icon-btn progreso-download-btn-header"
-       title="Descargar datos de estadísticas de progreso (.csv)"
-       aria-label="Descargar datos de estadísticas de progreso (.csv)">
-      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
-      </svg>
-    </a>
-    <button type="button"
-            class="progreso-icon-btn progreso-print-btn"
-            title="Imprimir estadísticas de progreso"
-            aria-label="Imprimir estadísticas de progreso"
-            onclick="window.print()">
-      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <polyline points="6 9 6 2 18 2 18 9"/>
-        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
-        <rect x="6" y="14" width="12" height="8"/>
-      </svg>
-    </button>
-  </div>
+
 </div>
 
 
@@ -605,49 +583,73 @@ var MET_SCORES_BY_GOAL = {
 
 <p>Este apartado resume los resultados de esa evaluación continua, para describir el avance realizado en la consecución de los Objetivos de Desarrollo Sostenible en la Comunidad Autónoma del País Vasco.</p>
 
-<ul>
-  <li>
-    <p>Progreso de objetivos: presenta el grado de progreso de cada uno de los 17 Objetivos de Desarrollo Sostenible, y haciendo clic en la imagen de cada objetivo se pueden ver los datos de avance de las metas y los indicadores del objetivo.</p>
-  </li>
-  <li>
-    <p>Progreso de metas: muestra el número de metas, de entre las 169 que componen la Agenda 2030, que se encuentran en los diferentes estados de progreso y, yendo al detalle, permite visualizar los datos por objetivo.</p>
-  </li>
-  <li>
-    <p>Progreso de indicadores: muestra el número de indicadores que se encuentran en los diferentes estados de progreso y permite visualizar datos por objetivos, yendo al detalle.</p>
-  </li>
-</ul>
-
 <p>Para saber más sobre el procedimiento de evaluación del progreso, ver <a href="/site/es/metodologia/">Medición del progreso en los Objetivos de Desarrollo Sostenible</a>.</p>
 
-  <div class="progreso-action-icons progreso-action-icons-mobile">
-    <a href="https://eustat-pre.github.io/data/progreso.csv"
-       class="progreso-icon-btn progreso-download-btn-mobile"
-       title="Descargar datos de estadísticas de progreso (.csv)"
-       aria-label="Descargar datos de estadísticas de progreso (.csv)">
-      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
-      </svg>
-    </a>
-    <button type="button"
-            class="progreso-icon-btn progreso-print-btn"
-            title="Imprimir estadísticas de progreso"
-            aria-label="Imprimir estadísticas de progreso"
-            onclick="window.print()">
-      <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
-        <polyline points="6 9 6 2 18 2 18 9"/>
-        <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
-        <rect x="6" y="14" width="12" height="8"/>
-      </svg>
-    </button>
-  </div>
+
 </div>
 
 
 
   <!-- Barra panorÃ¡mica: 17 objetivos situados segÃºn su puntuaciÃ³n -->
-  <h2 class="om-overview-title">Progreso de objetivos</h2>
+  
+  
+  
+  <div class="om-section-head">
+    <h2 class="om-overview-title om-overview-title--with-desc">Progreso de objetivos</h2>
+    
+<div class="progreso-action-icons">
+  <a href="https://eustat-pre.github.io/data/progreso_objetivos.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
+  </div>
+  
+  <p class="om-overview-desc">Presenta el grado de progreso de cada uno de los 17 Objetivos de Desarrollo Sostenible, y haciendo clic en la imagen de cada objetivo se pueden ver los datos de avance de las metas y los indicadores del objetivo.</p>
+  
+  
+<div class="progreso-action-icons progreso-action-icons-mobile">
+  <a href="https://eustat-pre.github.io/data/progreso_objetivos.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
   <div class="om-overview-section">
     <div class="om-overview-track om-overview-track--icons"
          id="om-overview-track" aria-hidden="true">
@@ -706,7 +708,61 @@ var MET_SCORES_BY_GOAL = {
   <section class="om-informe-section">
     
     
-    <h2>Progreso de metas <span class="total-inline"><span>169</span></span></h2>
+    <div class="om-section-head">
+      <h2>Progreso de metas <span class="total-inline"><span>169</span></span></h2>
+      
+<div class="progreso-action-icons">
+  <a href="https://eustat-pre.github.io/data/progreso_metas.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
+    </div>
+    
+    <p class="om-overview-desc">Muestra el número de metas, de entre las 169 que componen la Agenda 2030, que se encuentran en los diferentes estados de progreso y, yendo al detalle, permite visualizar los datos por objetivo.</p>
+    
+<div class="progreso-action-icons progreso-action-icons-mobile">
+  <a href="https://eustat-pre.github.io/data/progreso_metas.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
     <div class="goal goal-overall">
       <div class="frame goal-tiles">
         <img src="/site/assets/img/SDG Wheel_Transparent-01.png"
@@ -1452,7 +1508,61 @@ var MET_SCORES_BY_GOAL = {
   <section class="om-informe-section">
     
     
-    <h2>Progreso de indicadores <span class="total-inline"><span>261</span></span></h2>
+    <div class="om-section-head">
+      <h2>Progreso de indicadores <span class="total-inline"><span>261</span></span></h2>
+      
+<div class="progreso-action-icons">
+  <a href="https://eustat-pre.github.io/data/progreso.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
+    </div>
+    
+    <p class="om-overview-desc">Muestra el número de indicadores que se encuentran en los diferentes estados de progreso y permite visualizar datos por objetivos, yendo al detalle.</p>
+    
+<div class="progreso-action-icons progreso-action-icons-mobile">
+  <a href="https://eustat-pre.github.io/data/progreso.csv"
+     class="progreso-icon-btn progreso-download-btn-header"
+     title="Descargar datos de estadísticas de progreso (.csv)"
+     aria-label="Descargar datos de estadísticas de progreso (.csv)">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+      <polyline points="7 10 12 15 17 10"/>
+      <line x1="12" y1="15" x2="12" y2="3"/>
+    </svg>
+  </a>
+  <button type="button"
+          class="progreso-icon-btn progreso-print-btn"
+          title="Imprimir estadísticas de progreso"
+          aria-label="Imprimir estadísticas de progreso"
+          onclick="window.print()">
+    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+      <polyline points="6 9 6 2 18 2 18 9"/>
+      <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"/>
+      <rect x="6" y="14" width="12" height="8"/>
+    </svg>
+  </button>
+</div>
+
     <div class="goal goal-overall">
       <div class="frame goal-tiles">
         <img src="/site/assets/img/SDG Wheel_Transparent-01.png"
@@ -2719,7 +2829,7 @@ var MET_SCORES_BY_GOAL = {
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = '';</script>
 
-<script src='/site/assets/js/sdg.js?v=20261130122950'></script>
+<script src='/site/assets/js/sdg.js?v=20261201113136'></script>
 
 
 <script>
@@ -2739,7 +2849,7 @@ var MET_SCORES_BY_GOAL = {
 
     
     
-    <script src="/site/assets/js/custom.js?v=20261130122950"></script><script>
+    <script src="/site/assets/js/custom.js?v=20261201113136"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
