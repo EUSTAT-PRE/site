@@ -3279,7 +3279,7 @@ ul.iconillo {
         background: rgba(255, 255, 255, 0.8); }
     .layout-progrestatus #main-content .statuses > div .status.notapplicable, .layout-progrestatus-metas #main-content .statuses > div .status.notapplicable, .layout-progrestatus-objetivos #main-content .statuses > div .status.notapplicable {
       border: none; }
-    .layout-progrestatus #main-content .statuses > div .status.not-available, .layout-progrestatus-metas #main-content .statuses > div .status.not-available, .layout-progrestatus-objetivos #main-content .statuses > div .status.not-available {
+    .layout-progrestatus #main-content .statuses > div .status.not-available, .layout-progrestatus-metas #main-content .statuses > div .status.not-available, .layout-progrestatus-objetivos #main-content .statuses > div .status.not-available, .layout-progrestatus #main-content .statuses > div .status.noevaluado, .layout-progrestatus-metas #main-content .statuses > div .status.noevaluado, .layout-progrestatus-objetivos #main-content .statuses > div .status.noevaluado {
       background-color: #ccd5dd;
       background: #ccd5dd;
       border-color: #ccd5dd; }
@@ -3573,7 +3573,7 @@ ul.iconillo {
       color: black !important; }
   .layout-progrestatus.contrast-high #main-content .statuses .status.notstarted, .contrast-high.layout-progrestatus-metas #main-content .statuses .status.notstarted, .contrast-high.layout-progrestatus-objetivos #main-content .statuses .status.notstarted {
     border: 1px solid white !important; }
-  .layout-progrestatus.contrast-high #main-content .statuses .status.not-available, .contrast-high.layout-progrestatus-metas #main-content .statuses .status.not-available, .contrast-high.layout-progrestatus-objetivos #main-content .statuses .status.not-available {
+  .layout-progrestatus.contrast-high #main-content .statuses .status.not-available, .contrast-high.layout-progrestatus-metas #main-content .statuses .status.not-available, .contrast-high.layout-progrestatus-objetivos #main-content .statuses .status.not-available, .layout-progrestatus.contrast-high #main-content .statuses .status.noevaluado, .contrast-high.layout-progrestatus-metas #main-content .statuses .status.noevaluado, .contrast-high.layout-progrestatus-objetivos #main-content .statuses .status.noevaluado {
     background-color: #ccd5dd !important;
     background: #ccd5dd !important;
     border-color: #ccd5dd !important; }
