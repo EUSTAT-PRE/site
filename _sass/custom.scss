@@ -526,7 +526,8 @@ ul.iconillo {
                     &.notapplicable {
                         border: none;
                     }
-                    &.not-available {
+                    &.not-available,
+                    &.noevaluado {
                         background-color: #ccd5dd;
                         background: #ccd5dd;
                         border-color: #ccd5dd;
@@ -833,7 +834,8 @@ ul.iconillo {
                     &.notstarted {
                         border: $status-border-notstarted-highContrast !important;
                     }
-                    &.not-available {
+                    &.not-available,
+                    &.noevaluado {
                         background-color: #ccd5dd !important;
                         background: #ccd5dd !important;
                         border-color: #ccd5dd !important;
