@@ -1,4 +1,4 @@
-﻿// Enter any custom Sass in this file.
+// Enter any custom Sass in this file.
 
 body {
   background: white;
@@ -893,7 +893,8 @@ ul.iconillo {
     margin-top: 12px;
   }
   @media (max-width: 992px) {
-    .progreso-intro-header .progreso-action-icons { display: none; }
+    .progreso-intro-header .progreso-action-icons,
+    .om-section-head .progreso-action-icons { display: none; }
     .progreso-action-icons-mobile { display: flex; }
   }
 }
@@ -907,6 +908,7 @@ ul.iconillo {
   }
 
   // Ocultar elementos no Ãºtiles al imprimir
+  .layout-progrestatus-objetivos .progreso-action-icons,
   .layout-progrestatus .progreso-action-icons,
   .layout-progrestatus .progreso-action-icons-mobile,
   .layout-progrestatus #back-to-top,
@@ -1333,17 +1335,26 @@ div.goal-target {
 
   // ── Barra panorámica ──────────────────────────────────────
   // Título del gráfico de objetivos (coherente con los informes de metas/indicadores)
-  .om-overview-title {
-    margin-bottom: 24px;
-  }
+  // Cabecera de cada sección: título a la izquierda, botones (CSV/imprimir) a la derecha.
+  // En móvil los botones de la cabecera se ocultan y se muestran bajo la descripción.
+  .om-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 10px;
 
-  // Si hay explicación bajo el título, el margen lo pone el párrafo
-  .om-overview-title--with-desc {
-    margin-bottom: 8px;
+    > h2 {
+      margin: 0;
+    }
   }
 
   .om-overview-desc {
     margin: 0 0 24px;
+  }
+
+  .progreso-action-icons-mobile {
+    margin: -12px 0 24px;
   }
 
   .om-overview-section {
@@ -1653,8 +1664,7 @@ div.goal-target {
   .om-informe-section {
     margin-top: 100px;
 
-    > h2 {
-      margin-bottom: 24px;
+    .om-section-head > h2 {
       display: flex;
       align-items: center;
       gap: 10px;
