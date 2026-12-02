@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261202131843">
+        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261202135609">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -647,13 +647,13 @@ data-event-label="high"
             <div class="progress-status-inline">
                 
                 <div class="progress-status-image">
-                    <img src="/site/assets/img/progress/sin_datos_disponibles.webp" alt="Datos no disponibles" />
+                    <img src="/site/assets/img/progress/alcanzado.webp" alt="Meta alcanzada o en vías de alcanzarla" />
                 </div>
                 
                 
                     
                     <div class="progress-status-label">
-                        Datos no disponibles
+                        Meta alcanzada o en vías de alcanzarla
                     </div>
                     
                 
@@ -678,12 +678,12 @@ data-event-label="high"
   data-indicatorid='indicator_14-2-1'
   data-id="14-2-1"
   data-country="Total"
-  data-charttitle="Número de países que aplican enfoques basados en los ecosistemas para gestionar las zonas marinas"
+  data-charttitle="Aplicación de enfoques basados en ecosistemas para gestionar las zonas marinas"
   data-charttitles="[]"
   data-measurementunit=""
   data-xaxislabel=""
-  data-showdata="false"
-  data-graphtype="line"
+  data-showdata="true"
+  data-graphtype="bar"
   data-graphtypes="null"
   data-geocoderegex=""
   data-showmap="false"
@@ -694,14 +694,506 @@ data-event-label="high"
   data-graphtargetlines="null"
   data-graphseriesbreaks="null"
   data-indicatordownloads="null"
-  data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Año&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Valor&quot;}]}"
+  data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Año&quot;},{&quot;name&quot;:&quot;Units&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Lógica (1=Sí, -1=No)&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Unidad&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Valor&quot;}]}"
   data-compositebreakdownlabel=""
   data-precision="[]"
   data-proxy=""
   data-proxyseries="null"
 >
   
-  <div id="indicator-main" class="indicator-main col-md-12">
+  <span role="status" class="visually-hidden" id="indicator-data-view-status"></span>
+  <span role="status" class="visually-hidden" id="indicator-data-unit-status"></span>
+  <span role="status" class="visually-hidden" id="indicator-data-series-status"></span>
+  <div id="indicator-sidebar" class="indicator-sidebar col-md-3">
+    <div id="serieses"></div>
+<div id="units"></div>
+<div id="toolbar">
+  <span id="series-help">
+    <h4>Subcategorías</h4>
+    <p>Elija categorías de las listas desplegables a continuación para ver diferentes desgloses de los datos. Algunos no estarán disponibles hasta que se elija un nivel superior.</p>
+  </span>
+  <div id="fields">
+    <p class="async-loading" data-img="/site/assets/img/loading-small.gif"></p>
+  </div>
+</div>
+
+  </div>
+  <div id="indicator-main" class="indicator-main col-md-9">
+    
+
+
+
+
+<div id="headlineTable">
+
+  <div id="datatables">
+
+    
+    <a role="button" href="https://eustat-pre.github.io/data/es/headline/14-2-1.csv" class="btn btn-primary btn-download" download="indicator_14-2-1.csv" tabindex="0" role="button">Descargar los datos de los titulares (.csv)</a>
+    
+    <a role="button" href="https://eustat-pre.github.io/data/es/data/14-2-1.csv" class="btn btn-primary btn-download" download='indicator_14-2-1.csv' tabindex='0' role='button'>Descargar datos de origen (.csv)</a>
+
+    <p class="no-js-disaggregation-hint">Descargar los datos de origen para los desgloses (.csv)</p>
+
+    
+    <h3>Datos principales</h3>
+    <table class="table-responsive table table-hover dataTable no-footer" role="grid">
+      <caption>Aplicación de enfoques basados en ecosistemas para gestionar las zonas marinas</caption>
+      <thead>
+        
+        
+        <th scope="col">Year</th>
+        
+        
+        
+        <th scope="col">Value</th>
+        
+        
+        
+        <th scope="col" class="table-value">Units</th>
+        
+        
+      </thead>
+      <tbody>
+        
+        <tr>
+          
+          
+          <td>2015</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2016</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2017</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2018</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2019</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2020</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2021</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2022</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2023</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2024</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2025</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Lógica (1=Sí, -1=No)</td>
+          
+          
+        </tr>
+        
+      </tbody>
+    </table>
+    
+  </div>
+
+  
+  <div id="datatableFooter">
+    
+    
+    <p>Área geográfica: </p>
+    
+    
+    <p>Unidad de medida: </p>
+    
+    
+    <p>Nota: </p>
+    
+  </div>
+  
+
+</div>
+
+
+<section>
+
+  <p class="async-loading" data-img="/site/assets/img/loading-small.gif"></p>
+
+  <div class="async-loaded mt-4" style="display:none;">
+
+    <div style="display: none;">
+    <span id="table-alternative">Para la alternativa de datos en forma de tabla, véase la pestaña Tabla.</span>
+  </div>
+  <ul class="nav nav-tabs non-stacking-tabs data-view" role="tablist">
+    
+    <li role="presentation"
+      class="
+        nav-item
+        
+        
+      ">
+      <button
+        class="nav-link active"
+        data-bs-toggle="tab"
+        role="tab"
+        type="button"
+        
+          id="tab-chartview"
+          data-bs-target="#chartview"
+          aria-controls="chartview"
+          aria-describedby="table-alternative"
+          data-on="click"
+data-event-category="Tab change"
+data-event-action="Change data view"
+data-event-label="Change to Chart tab"
+
+        
+      >Gráfico</button>
+    </li>
+    
+    <li role="presentation"
+      class="
+        nav-item
+        
+        
+      ">
+      <button
+        class="nav-link "
+        data-bs-toggle="tab"
+        role="tab"
+        type="button"
+        
+          id="tab-tableview"
+          data-bs-target="#tableview"
+          aria-controls="tableview"
+          data-on="click"
+data-event-category="Tab change"
+data-event-action="Change data view"
+data-event-label="Change to Table tab"
+
+        
+      >Tabla</button>
+    </li>
+    
+  </ul>
+  
+    <div class="tab-content data-view">
+    
+      
+        <div role="tabpanel" class="tab-pane active" id="chartview">
+          
+
+    <div id="dataset-size-warning" style="display:none" role="alert">
+      <i class="fa fa-bolt"><span class="sr-only">Advertencia:</span></i>
+      Hay demasiados conjuntos de datos para mostrar en el gráfico. No todo se mostrará hasta que elimine algunas selecciones.
+    </div>
+
+    
+    <div id="selectionsChart">
+      <figure role="group">
+        <div id="chart-canvas">
+          <h4 id="chart-heading" class="chart-title">
+            Aplicación de enfoques basados en ecosistemas para gestionar las zonas marinas
+          </h4>
+          <div id="chart" class="plot-container">
+            <canvas
+    role="img"
+    aria-labelledby="chart-heading"
+    aria-describedby="table-alternative chart-annotations"
+    tabindex="0"
+ ></canvas>
+
+          </div>
+          <div id="plotLegend"></div>
+          
+
+
+
+<div id="selectionChartFooter" class="table-footer-text">
+  <h5 class="sr-only">Chart details</h5>
+    <dl>
+        
+
+        
+
+        <dt class="data-controlled-footer-field unit-from-data">Unidad de medida:</dt>
+        <dd class="data-controlled-footer-field unit-from-data"></dd>
+
+        
+
+        
+
+        
+
+        
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        >Nota:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        >Fecha última actualización datos:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        >:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        ></dd>
+        
+        
+    </dl>
+    
+    <dl class="observation-attribute-list"></dl>
+    
+</div>
+
+        </div>
+      </figure>
+      <div id="chartSelectionDownload" class="clearfix">
+        <button
+          id="btnSave"
+          title="Descargar la imagen del gráfico como PNG"
+          aria-label="Descargar la imagen del gráfico como PNG"
+          class='btn btn-primary btn-download'>
+          Descargar la imagen del gráfico (.png)
+        </button><!--
+   --></div>
+    </div>
+
+
+
+        </div>
+      
+    
+      
+        <div role="tabpanel" class="tab-pane " id="tableview">
+          <div style="display: none;">
+            <span id="column-sort-info">Pulse para ordenar por esta columna</span>
+          </div>
+          <div id="selectionsTable"></div>
+<dl id="tableTargetLines" class="clearfix"></dl>
+
+
+
+
+<div id="selectionTableFooter" class="table-footer-text">
+  <h5 class="sr-only">Chart details</h5>
+    <dl>
+        
+
+        
+
+        <dt class="data-controlled-footer-field unit-from-data">Unidad de medida:</dt>
+        <dd class="data-controlled-footer-field unit-from-data"></dd>
+
+        
+
+        
+
+        
+
+        
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        >Nota:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        >Fecha última actualización datos:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        >:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        ></dd>
+        
+        
+    </dl>
+    
+    <dl class="observation-attribute-list"></dl>
+    
+</div>
+
+<div id="tableSelectionDownload" class="clearfix"></div>
+
+        </div>
+      
+    
+  </div>
+  
+
+  </div>
+
+</section>
+
   
   <div class="mt-4">
 <ul class="nav nav-tabs" role="tablist">
@@ -806,7 +1298,7 @@ data-event-label="Change to indicator.global_metadata tab"
         <th scope="row">Indicador disponible </th>
         <td>
           
-            <p>La CA de Euskadi no elabora estadísticas oficiales continuas con la metodología del indicador</p>
+            <p>Aplicación de enfoques basados en ecosistemas para gestionar las zonas marinas</p>
 
           
         </td>
@@ -826,6 +1318,80 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       
+      
+      <tr>
+        <th scope="row">Meta </th>
+        <td>
+          
+            <p>14.2- De aquí a 2020, gestionar y proteger sosteniblemente los ecosistemas marinos y costeros para evitar efectos adversos importantes, incluso fortaleciendo su resiliencia, y adoptar medidas para restaurarlos a fin de restablecer la salud y la productividad de los océanos</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Objetivo </th>
+        <td>
+          
+            <p>14- Conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos para el desarrollo sostenible</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Definición del indicador </th>
+        <td>
+          
+            
+<p>Valor lógico que indica si se aplican enfoques basados en los ecosistemas para gestionar las zonas marinas.</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Fórmula teórica </th>
+        <td>
+          
+            
+\[EBE^{t} = \begin{cases}  1 &amp; \text{Sí se aplican enfoques basados en los ecosistemas en el año 𝑡} \\ -1 &amp; \text{No se aplican enfoques basados en los ecosistemas en el año 𝑡} \end{cases}\]
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
         
           
     
@@ -833,52 +1399,57 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Periodicidad </th>
+        <td>
           
-    
-    
-      
-      
-      
-        
+            <p>Anual</p>
+
           
-    
-    
-      
-      
-      
+        </td>
+        </tr>
         
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Observaciones </th>
+        <td>
           
-    
-    
-      
-      
-      
+            <p>La aplicación de un enfoque ecosistémico a la gestión de las zonas marinas se inicia con la entrada en vigor de la Ley 41/2010, de 29 de diciembre, de Protección del Medio Marino, cuya finalidad es garantizar que las actividades humanas en el mar no comprometan la conservación de los ecosistemas marinos. Más información: ‘<a href="https://www.miteco.gob.es/es/costas/temas/proteccion-medio-marino/ordenacion-del-espacio-maritimo.html">Ministerio para la Transición Ecológica y el Reto Demográfico</a>’</p>
+
+<p>Azti ha desarrollado la herramienta de evaluación ‘<a href="https://aztidata.es/EB-MSP/">Ecosystem-based Marine Spatial Planning Assessment tool</a>’ para evaluar la gestión de los espacios marinos a través de 130 indicadores. Más información ‘<a href="https://www.nature.com/articles/s43247-024-01975-7">aquí</a>’</p>
+
+          
+        </td>
+        </tr>
         
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">OCECA </th>
+        <td>
           
-    
-    
-      
-      
-      
+            <img src="/site/assets/img/oceca/ocecas_image.png" style="width: 200px; float: left; margin-right: 10px;" alt="Logo OCECAS">
+            <p>Indicador calculado utilizando una metodología armonizada entre los órganos centrales de estadística de las comunidades autónomas</p>
+
+          
+        </td>
+        </tr>
         
-          
-    
-    
       
-      
-      
-        
-          
-    
-    
-      
-      
-      
-        
-          
-    
-    
   
     
     
@@ -900,11 +1471,7 @@ data-event-label="Change to indicator.global_metadata tab"
   
     
     
-      
-      
-      
-        
-          
+  
     
     
       
@@ -982,10 +1549,27 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       <tr>
+        <th scope="row">Fecha última actualización datos </th>
+        <td>
+          
+            02/12/2026
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
         <th scope="row">Fecha última actualización metadatos </th>
         <td>
           
-            06/06/2025
+            02/12/2026
           
         </td>
         </tr>
@@ -1009,10 +1593,72 @@ data-event-label="Change to indicator.global_metadata tab"
         <div role="tabpanel" class="tab-pane " id="sources_alt">
             <article>
                 
-
                 
 
-    
+
+
+
+
+<div class="row">
+
+    <div class="col-md-6">
+        
+        <h4 class="sr-only">Fuente 1</h4>
+        
+        
+        <table class="table indicator-source-table">
+            
+            
+            
+            <tr>
+                <td colspan="2"><img alt="Fundación Azti" src="/site/assets/img/fuentes/Azti.png" /></td>
+            </tr>
+            
+            
+            
+            <tr>
+                <th scope="row">Organización</th>
+                <td>Fundación Azti</td>
+            </tr>
+            
+            
+            
+            <tr>
+                <th scope="row">Periodicidad</th>
+                <td>Anual</td>
+            </tr>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <tr>
+                <th scope="row">Enlace a la fuente de datos</th>
+                
+                
+                <td><a href="https://www.azti.es" target="_blank" rel="noopener noreferrer">Fundación Azti</a></td>
+                
+                
+            </tr>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        </table>
+    </div>
+
+</div>
 
 
             </article>
@@ -1102,8 +1748,19 @@ de evaluar los planes existentes y desarrollar la capacidad para una planificaci
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Comparabilidad entre el indicador disponible en la C.A. de Euskadi y el indicador de Naciones Unidas/Unión Europea </th>
+        <td>
           
+            <p>El indicador disponible cumple con los metadatos de Naciones Unidas.</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
     
     
       
@@ -1361,7 +2018,7 @@ de evaluar los planes existentes y desarrollar la capacidad para una planificaci
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = '';</script>
 
-<script src='/site/assets/js/sdg.js?v=20261202131843'></script>
+<script src='/site/assets/js/sdg.js?v=20261202135609'></script>
 
 
 <script>
@@ -1381,7 +2038,7 @@ de evaluar los planes existentes y desarrollar la capacidad para una planificaci
 
     
     
-    <script src="/site/assets/js/custom.js?v=20261202131843"></script><script>
+    <script src="/site/assets/js/custom.js?v=20261202135609"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>

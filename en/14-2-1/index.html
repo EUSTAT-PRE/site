@@ -147,7 +147,7 @@ var translations = {
         <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
         <link res="stylesheet" href="https://cdn.datatables.net/1.11.5/css/dataTables.bootstrap5.min.css">
         <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.5.0/css/font-awesome.min.css" crossorigin="">
-        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261202131843">
+        <link rel="stylesheet" href="/site/assets/css/style.css?v=20261202135609">
         <link rel="stylesheet" href="https://unpkg.com/leaflet@1.3.4/dist/leaflet.css"
           integrity="sha512-puBpdR0798OZvTTbP4A8Ix/l+A4dHDD0DGqYW6RQ+9jxkRFclaxxQb/SJAWZfWAkuyeQUytO7+7N4QKrDh+drA=="
           crossorigin=""/>
@@ -647,13 +647,13 @@ data-event-label="high"
             <div class="progress-status-inline">
                 
                 <div class="progress-status-image">
-                    <img src="/site/assets/img/progress/sin_datos_disponibles.webp" alt="No data available" />
+                    <img src="/site/assets/img/progress/alcanzado.webp" alt="Target met or on track" />
                 </div>
                 
                 
                     
                     <div class="progress-status-label">
-                        No data available
+                        Target met or on track
                     </div>
                     
                 
@@ -678,12 +678,12 @@ data-event-label="high"
   data-indicatorid='indicator_14-2-1'
   data-id="14-2-1"
   data-country="Total"
-  data-charttitle="Number of countries using ecosystem-based approaches to managing marine areas"
+  data-charttitle="Use of ecosystem-based approaches to managing marine areas"
   data-charttitles="[]"
   data-measurementunit=""
   data-xaxislabel=""
-  data-showdata="false"
-  data-graphtype="line"
+  data-showdata="true"
+  data-graphtype="bar"
   data-graphtypes="null"
   data-geocoderegex=""
   data-showmap="false"
@@ -694,14 +694,506 @@ data-event-label="high"
   data-graphtargetlines="null"
   data-graphseriesbreaks="null"
   data-indicatordownloads="null"
-  data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Year&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;number&quot;,&quot;title&quot;:&quot;Value&quot;}]}"
+  data-dataschema="{&quot;fields&quot;:[{&quot;name&quot;:&quot;Year&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Year&quot;},{&quot;name&quot;:&quot;Units&quot;,&quot;type&quot;:&quot;string&quot;,&quot;constraints&quot;:{&quot;enum&quot;:[&quot;Logic (1=Yes, -1=No)&quot;,&quot;&quot;]},&quot;title&quot;:&quot;Unit&quot;},{&quot;name&quot;:&quot;Value&quot;,&quot;type&quot;:&quot;integer&quot;,&quot;title&quot;:&quot;Value&quot;}]}"
   data-compositebreakdownlabel=""
   data-precision="[]"
   data-proxy=""
   data-proxyseries="null"
 >
   
-  <div id="indicator-main" class="indicator-main col-md-12">
+  <span role="status" class="visually-hidden" id="indicator-data-view-status"></span>
+  <span role="status" class="visually-hidden" id="indicator-data-unit-status"></span>
+  <span role="status" class="visually-hidden" id="indicator-data-series-status"></span>
+  <div id="indicator-sidebar" class="indicator-sidebar col-md-3">
+    <div id="serieses"></div>
+<div id="units"></div>
+<div id="toolbar">
+  <span id="series-help">
+    <h4>Sub-categories</h4>
+    <p>Choose categories from the dropdowns below to see different breakdowns of the data. Some will not be available until a higher level is chosen.</p>
+  </span>
+  <div id="fields">
+    <p class="async-loading" data-img="/site/assets/img/loading-small.gif"></p>
+  </div>
+</div>
+
+  </div>
+  <div id="indicator-main" class="indicator-main col-md-9">
+    
+
+
+
+
+<div id="headlineTable">
+
+  <div id="datatables">
+
+    
+    <a role="button" href="https://eustat-pre.github.io/data/en/headline/14-2-1.csv" class="btn btn-primary btn-download" download="indicator_14-2-1.csv" tabindex="0" role="button">Download headline data (.csv)</a>
+    
+    <a role="button" href="https://eustat-pre.github.io/data/en/data/14-2-1.csv" class="btn btn-primary btn-download" download='indicator_14-2-1.csv' tabindex='0' role='button'>Download source data (.csv)</a>
+
+    <p class="no-js-disaggregation-hint">Download source data for disaggregations (.csv)</p>
+
+    
+    <h3>Headline data</h3>
+    <table class="table-responsive table table-hover dataTable no-footer" role="grid">
+      <caption>Use of ecosystem-based approaches to managing marine areas</caption>
+      <thead>
+        
+        
+        <th scope="col">Year</th>
+        
+        
+        
+        <th scope="col">Value</th>
+        
+        
+        
+        <th scope="col" class="table-value">Units</th>
+        
+        
+      </thead>
+      <tbody>
+        
+        <tr>
+          
+          
+          <td>2015</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2016</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2017</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2018</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2019</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2020</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2021</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2022</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2023</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2024</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+        <tr>
+          
+          
+          <td>2025</td>
+          
+          
+          
+          <td>1</td>
+          
+          
+          
+          <td class="table-value">Logic (1=Yes, -1=No)</td>
+          
+          
+        </tr>
+        
+      </tbody>
+    </table>
+    
+  </div>
+
+  
+  <div id="datatableFooter">
+    
+    
+    <p>Geographical Area: </p>
+    
+    
+    <p>Unit of Measurement: </p>
+    
+    
+    <p>Footnote: </p>
+    
+  </div>
+  
+
+</div>
+
+
+<section>
+
+  <p class="async-loading" data-img="/site/assets/img/loading-small.gif"></p>
+
+  <div class="async-loaded mt-4" style="display:none;">
+
+    <div style="display: none;">
+    <span id="table-alternative">For tabular data alternative see Table tab.</span>
+  </div>
+  <ul class="nav nav-tabs non-stacking-tabs data-view" role="tablist">
+    
+    <li role="presentation"
+      class="
+        nav-item
+        
+        
+      ">
+      <button
+        class="nav-link active"
+        data-bs-toggle="tab"
+        role="tab"
+        type="button"
+        
+          id="tab-chartview"
+          data-bs-target="#chartview"
+          aria-controls="chartview"
+          aria-describedby="table-alternative"
+          data-on="click"
+data-event-category="Tab change"
+data-event-action="Change data view"
+data-event-label="Change to Chart tab"
+
+        
+      >Chart</button>
+    </li>
+    
+    <li role="presentation"
+      class="
+        nav-item
+        
+        
+      ">
+      <button
+        class="nav-link "
+        data-bs-toggle="tab"
+        role="tab"
+        type="button"
+        
+          id="tab-tableview"
+          data-bs-target="#tableview"
+          aria-controls="tableview"
+          data-on="click"
+data-event-category="Tab change"
+data-event-action="Change data view"
+data-event-label="Change to Table tab"
+
+        
+      >Table</button>
+    </li>
+    
+  </ul>
+  
+    <div class="tab-content data-view">
+    
+      
+        <div role="tabpanel" class="tab-pane active" id="chartview">
+          
+
+    <div id="dataset-size-warning" style="display:none" role="alert">
+      <i class="fa fa-bolt"><span class="sr-only">Warning:</span></i>
+      There are too many datasets to show on the chart. Not all will be shown until you remove some selections.
+    </div>
+
+    
+    <div id="selectionsChart">
+      <figure role="group">
+        <div id="chart-canvas">
+          <h4 id="chart-heading" class="chart-title">
+            Use of ecosystem-based approaches to managing marine areas
+          </h4>
+          <div id="chart" class="plot-container">
+            <canvas
+    role="img"
+    aria-labelledby="chart-heading"
+    aria-describedby="table-alternative chart-annotations"
+    tabindex="0"
+ ></canvas>
+
+          </div>
+          <div id="plotLegend"></div>
+          
+
+
+
+<div id="selectionChartFooter" class="table-footer-text">
+  <h5 class="sr-only">Chart details</h5>
+    <dl>
+        
+
+        
+
+        <dt class="data-controlled-footer-field unit-from-data">Unit of Measurement:</dt>
+        <dd class="data-controlled-footer-field unit-from-data"></dd>
+
+        
+
+        
+
+        
+
+        
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        >Footnote:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        >Data last updated:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        >:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        ></dd>
+        
+        
+    </dl>
+    
+    <dl class="observation-attribute-list"></dl>
+    
+</div>
+
+        </div>
+      </figure>
+      <div id="chartSelectionDownload" class="clearfix">
+        <button
+          id="btnSave"
+          title="Download chart image as PNG"
+          aria-label="Download chart image as PNG"
+          class='btn btn-primary btn-download'>
+          Download chart image (.png)
+        </button><!--
+   --></div>
+    </div>
+
+
+
+        </div>
+      
+    
+      
+        <div role="tabpanel" class="tab-pane " id="tableview">
+          <div style="display: none;">
+            <span id="column-sort-info">Click to sort by this column</span>
+          </div>
+          <div id="selectionsTable"></div>
+<dl id="tableTargetLines" class="clearfix"></dl>
+
+
+
+
+<div id="selectionTableFooter" class="table-footer-text">
+  <h5 class="sr-only">Chart details</h5>
+    <dl>
+        
+
+        
+
+        <dt class="data-controlled-footer-field unit-from-data">Unit of Measurement:</dt>
+        <dd class="data-controlled-footer-field unit-from-data"></dd>
+
+        
+
+        
+
+        
+
+        
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        >Footnote:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="COMMENT_TS"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        >Data last updated:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="DATA_LAST_UPDATE"
+        ></dd>
+        
+        <dt
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        >:</dt>
+        <dd
+          class="data-controlled-footer-field"
+          data-ts-attribute="Progress"
+        ></dd>
+        
+        
+    </dl>
+    
+    <dl class="observation-attribute-list"></dl>
+    
+</div>
+
+<div id="tableSelectionDownload" class="clearfix"></div>
+
+        </div>
+      
+    
+  </div>
+  
+
+  </div>
+
+</section>
+
   
   <div class="mt-4">
 <ul class="nav nav-tabs" role="tablist">
@@ -806,7 +1298,7 @@ data-event-label="Change to indicator.global_metadata tab"
         <th scope="row">Available indicator </th>
         <td>
           
-            <p>The Basque Country does not produce continuous official statistics using the indicator methodology.</p>
+            <p>Use of ecosystem-based approaches to managing marine areas</p>
 
           
         </td>
@@ -826,6 +1318,80 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       
+      
+      <tr>
+        <th scope="row">Target </th>
+        <td>
+          
+            <p>14.2 By 2020, sustainably manage and protect marine and coastal ecosystems to avoid significant adverse impacts, including by strengthening their resilience, and take action for their restoration in order to achieve healthy and productive oceans</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Goal </th>
+        <td>
+          
+            <p>14- Conserve and sustainably use the oceans, seas and marine resources for sustainable development</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Definition </th>
+        <td>
+          
+            
+<p>Logical value indicating whether ecosystem-based approaches are applied to manage marine areas.</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Theoretical formula </th>
+        <td>
+          
+            
+\[EBA^{t} = \begin{cases}  1 &amp; \text{Ecosystem-based approaches are applied in year 𝑡} \\ -1 &amp; \text{Ecosystem-based approaches are not applied in year 𝑡} \end{cases}\]
+
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
         
           
     
@@ -833,52 +1399,58 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Frequency </th>
+        <td>
           
-    
-    
-      
-      
-      
-        
+            <p>Annual</p>
+
           
-    
-    
-      
-      
-      
+        </td>
+        </tr>
         
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">Observations </th>
+        <td>
           
-    
-    
-      
-      
-      
+            
+<p>The application of an ecosystem-based approach to the management of marine areas began with the entry into force of Law 41/2010, of December 29, on the Protection of the Marine Environment, which aims to ensure that human activities at sea do not compromise the conservation of marine ecosystems. More information: ‘<a href="https://www.miteco.gob.es/es/costas/temas/proteccion-medio-marino/ordenacion-del-espacio-maritimo.html">Ministry for Ecological Transition and Demographic Challenge</a>’</p>
+
+<p>Azti has developed the ‘<a href="https://aztidata.es/EB-MSP/">Ecosystem-based Marine Spatial Planning Assessment tool</a>’ to evaluate the management of marine areas using 130 indicators. More information ‘<a href="https://www.nature.com/articles/s43247-024-01975-7">here</a>’</p>
+
+          
+        </td>
+        </tr>
         
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
+        <th scope="row">OCECA </th>
+        <td>
           
-    
-    
-      
-      
-      
+            <img src="/site/assets/img/oceca/ocecas_image.png" style="width: 200px; float: left; margin-right: 10px;" alt="Logo OCECAS">
+            <p>Indicator calculated using a methodology harmonised across the central statistical bodies of the autonomous communities</p>
+
+          
+        </td>
+        </tr>
         
-          
-    
-    
       
-      
-      
-        
-          
-    
-    
-      
-      
-      
-        
-          
-    
-    
   
     
     
@@ -900,11 +1472,7 @@ data-event-label="Change to indicator.global_metadata tab"
   
     
     
-      
-      
-      
-        
-          
+  
     
     
       
@@ -982,10 +1550,27 @@ data-event-label="Change to indicator.global_metadata tab"
       
       
       <tr>
+        <th scope="row">Data last updated </th>
+        <td>
+          
+            2026/12/02
+          
+        </td>
+        </tr>
+        
+      
+  
+    
+    
+      
+      
+      
+      
+      <tr>
         <th scope="row">Metadata last updated </th>
         <td>
           
-            2025/06/06
+            2026/12/02
           
         </td>
         </tr>
@@ -1009,10 +1594,72 @@ data-event-label="Change to indicator.global_metadata tab"
         <div role="tabpanel" class="tab-pane " id="sources_alt">
             <article>
                 
-
                 
 
-    
+
+
+
+
+<div class="row">
+
+    <div class="col-md-6">
+        
+        <h4 class="sr-only">Source 1</h4>
+        
+        
+        <table class="table indicator-source-table">
+            
+            
+            
+            <tr>
+                <td colspan="2"><img alt="Azti Foundation" src="/site/assets/img/fuentes/Azti.png" /></td>
+            </tr>
+            
+            
+            
+            <tr>
+                <th scope="row">Organisation</th>
+                <td>Azti Foundation</td>
+            </tr>
+            
+            
+            
+            <tr>
+                <th scope="row">Periodicity</th>
+                <td>Annual</td>
+            </tr>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            <tr>
+                <th scope="row">Link to data source</th>
+                
+                
+                <td><a href="https://www.azti.es/en/" target="_blank" rel="noopener noreferrer">Azti Foundation</a></td>
+                
+                
+            </tr>
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+            
+        </table>
+    </div>
+
+</div>
 
 
             </article>
@@ -1101,8 +1748,19 @@ build capacity for integrated planning.</p>
       
       
       
-        
+      
+      <tr>
+        <th scope="row">Comparability between the available indicator and the UN indicator </th>
+        <td>
           
+            <p>The available indicator complies with United Nations metadata.</p>
+
+          
+        </td>
+        </tr>
+        
+      
+  
     
     
       
@@ -1360,7 +2018,7 @@ build capacity for integrated planning.</p>
 <script>translations['search'] = translations['search'] || {};
     translations['search']['search'] = '';</script>
 
-<script src='/site/assets/js/sdg.js?v=20261202131843'></script>
+<script src='/site/assets/js/sdg.js?v=20261202135609'></script>
 
 
 <script>
@@ -1380,7 +2038,7 @@ build capacity for integrated planning.</p>
 
     
     
-    <script src="/site/assets/js/custom.js?v=20261202131843"></script><script>
+    <script src="/site/assets/js/custom.js?v=20261202135609"></script><script>
     new indicatorInit();
     new accessibilitySwitcher();
 </script>
