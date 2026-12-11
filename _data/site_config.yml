@@ -217,9 +217,8 @@ menu:
   - path: /
     translation_key: general.home
     dropdown: []
-  - path: /jarraipen-txostena
+  - path: /helburu-jarraipen-txostena
     translation_key: menu.reporting_status
-    dropdown: []
   - translation_key: menu.desagregaciones
     dropdown:
       - path: /lurraldea/
@@ -252,33 +251,66 @@ news:
 observation_attributes:
   - field: COMMENT_OBS
     label: indicator.footnote
+auto_progress_calculation: true
 progress_status:
   status_heading: status.progress_status
   status_help: status.progress_status
   status_types:
+    # === Estados Eurostat (generados por motor automático) ===
+    - value: significant_progress
+      label: status.significant_progress_sin_target
+      image: assets/img/progress/alcanzado.webp
+      alt: status.significant_progress_sin_target
+      hide_on_goal_pages: false
+    - value: moderate_progress
+      label: status.moderate_progress_sin_target
+      image: assets/img/progress/en_progreso.webp
+      alt: status.moderate_progress_sin_target
+      hide_on_goal_pages: false
+    - value: no_progress
+      label: status.no_progress_sin_target
+      image: assets/img/progress/sin_progreso.webp
+      alt: status.no_progress_sin_target
+      hide_on_goal_pages: false
+    - value: moderate_deterioration
+      label: status.moderate_deterioration_sin_target
+      image: assets/img/progress/retroceso.webp
+      alt: status.moderate_deterioration_sin_target
+      hide_on_goal_pages: false
+    - value: significant_deterioration
+      label: status.significant_deterioration_sin_target
+      image: assets/img/progress/retroceso_significativo.webp
+      alt: status.significant_deterioration_sin_target
+      hide_on_goal_pages: false
+    - value: not_available
+      label: status.no_evaluado
+      image: assets/img/progress/no_evaluable.webp
+      alt: status.no_evaluado
+      hide_on_goal_pages: false
+    # === Estados legacy (compatibilidad con progress_status manual) ===
     - value: alcanzado
-      label: status.alcanzado
-      image: assets/img/progress/alcanzado.png
-      alt: status.alcanzado
+      label: status.significant_progress_sin_target
+      image: assets/img/progress/alcanzado.webp
+      alt: status.significant_progress_sin_target
       hide_on_goal_pages: false
     - value: progreso
-      label: status.en_progreso
-      image: assets/img/progress/en_progreso.png
-      alt: status.en_progreso
+      label: status.moderate_progress_sin_target
+      image: assets/img/progress/en_progreso.webp
+      alt: status.moderate_progress_sin_target
       hide_on_goal_pages: false
     - value: retroceso
-      label: status.retroceso
-      image: assets/img/progress/retroceso.png
-      alt: status.retroceso
+      label: status.moderate_deterioration_sin_target
+      image: assets/img/progress/retroceso.webp
+      alt: status.moderate_deterioration_sin_target
       hide_on_goal_pages: false
     - value: noevaluado
       label: status.no_evaluado
-      image: assets/img/progress/no_evaluado.png
+      image: assets/img/progress/no_evaluable.webp
       alt: status.no_evaluado
       hide_on_goal_pages: false
     - value: notstarted
       label: status.no_data_available
-      image: assets/img/progress/notstarted.png
+      image: assets/img/progress/sin_datos_disponibles.webp
       alt: status.no_data_available
       hide_on_goal_pages: false
     - value: notapplicable
@@ -313,5 +345,7 @@ time_series_attributes:
     label: indicator.footnote
   - field: DATA_LAST_UPDATE
     label: metadata_fields.national_data_update_url
+  - field: Progress
+    label: ''
 use_new_config_forms: true
 
