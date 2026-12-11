@@ -20,7 +20,7 @@ comprensible y comparable, Eustat ha desarrollado una metodología basada fundam
 Europea](https://ec.europa.eu/eurostat/documents/d/sdi/eu-dg-assessment-approach-2026-06-03), con algunas aportaciones de la [metodología del INE](https://ine.es/ods/medicion_ods_2025.pdf) 
 y ciertas modificaciones para adaptar la medición a la realidad de la Comunidad Autónoma de Euskadi.   
 
-La evaluación del progreso mide si el indicador se acerca o se aleja de la meta establecida en la Agenda 2030 y a qué velocidad lo hace, centrándose en el avance en el tiempo y no en la 
+La evaluación del progreso mide si el indicador se acerca o se aleja de la meta global establecida en la Agenda 2030 de Naciones Unidas y a qué velocidad lo hace, centrándose en el avance en el tiempo y no en la 
 situación actual.
 
 La Agenda 2030 fija para algunos indicadores un objetivo cuantitativo para 2030 a nivel global. En estos casos, dicha meta se explicita en la página de cada indicador en esta plataforma y se ha adoptado para medir el progreso del indicador 
