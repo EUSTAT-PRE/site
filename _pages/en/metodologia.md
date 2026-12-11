@@ -18,7 +18,7 @@ Various organizations have developed methodologies to measure progress on SDG in
 on the one used by [Eurostat to measure progress on the European Union’s SDG indicators](https://ec.europa.eu/eurostat/documents/d/sdi/eu-dg-assessment-approach-2026-06-03), incorporating elements from 
 [INE’s methodology](https://ine.es/ods/medicion_ods_2025.pdf), along with specific modifications to adapt the assessment to the reality of the Basque Autonomous Community.
 
-The assessment method considers whether an indicator has progressed towards or moved away from the target set in the 2030 Agenda, as well as the speed of this movement. The method focuses on progress over time and not on the current status.
+The assessment method considers whether an indicator has progressed towards or moved away from the global target set in the United Nations 2030 Agenda, as well as the speed of this movement. The method focuses on progress over time and not on the current status.
 
 For some indicators, the 2030 Agenda established global quantitative targets to be achieved by 2030. In these cases, the target has been adopted to measure progress on the indicator within the Basque Autonomous Community.
 
