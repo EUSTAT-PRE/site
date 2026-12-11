@@ -19,7 +19,7 @@ GJHetarako aurrerapena neurtzeko erakunde desberdinek garatutako metodologiak da
 Eustatek garatutako metodologia nagusiki [Eurostatek Europar Batasuneko GJHen adierazleetan izandako aurrerapena neurtzeko erabiltzen duen metodologian](https://ec.europa.eu/eurostat/documents/d/sdi/eu-dg-assessment-approach-2026-06-03) 
 oinarritzen da, xehetasun batzuk [INEren metodologiatik](https://ine.es/ods/medicion_ods_2025.pdf) hartuz, eta zenbait egokitzapen eginez Euskal Autonomia Erkidegoko errealitatera moldatzeko.  
 
-Ebaluaketak neurtzen du adierazlea 2030 Agendan ezarritako xedera hurbiltzen ari den edo hartatik urruntzen ari den, eta zein abiaduratan; denboran zehar egindako 
+Ebaluaketak neurtzen du adierazlea nazio Batuen 2030 Agendan ezarritako xede globalera hurbiltzen ari den edo hartatik urruntzen ari den, eta zein abiaduratan; denboran zehar egindako 
 aurrerapenean jartzen du arreta, ez egungo egoeran.
 
 2030 Agendak adierazle batzuetarako mundu osorako xede kuantitatibo zehatza finkatu du. Kasu horietan, aurrerapena ebaluatzeko orduan Euskal Autonomia Erkidegorako xede hori bera hartu da.
